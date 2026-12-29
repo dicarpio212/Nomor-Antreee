@@ -44,7 +44,7 @@ ambilNomor();
 
 setInterval(() => {
   ambilNomor();
-}, 3000);
+}, 1000);
 
 tambahKasir.addEventListener("click", async function () {
   // Ambil nomor sekarang
@@ -80,7 +80,7 @@ tambahKasir.addEventListener("click", async function () {
 
   setInterval(() => {
     ambilNomor();
-  }, 3000);
+  }, 1000);
 });
 
 tambahPenaksir.addEventListener("click", async function () {
@@ -117,7 +117,7 @@ tambahPenaksir.addEventListener("click", async function () {
 
   setInterval(() => {
     ambilNomor();
-  }, 3000);
+  }, 1000);
 });
 
 kurangPenaksir.addEventListener("click", async function () {
@@ -160,7 +160,7 @@ kurangPenaksir.addEventListener("click", async function () {
 
   setInterval(() => {
     ambilNomor();
-  }, 3000);
+  }, 1000);
 });
 
 kurangKasir.addEventListener("click", async function () {
@@ -203,7 +203,7 @@ kurangKasir.addEventListener("click", async function () {
 
   setInterval(() => {
     ambilNomor();
-  }, 3000);
+  }, 1000);
 });
 
 reset.addEventListener("click", async function () {
@@ -239,7 +239,7 @@ reset.addEventListener("click", async function () {
 
   setInterval(() => {
     ambilNomor();
-  }, 3000);
+  }, 1000);
 });
 
 const admin = document.querySelector("#beranda #pw input");
@@ -272,5 +272,5 @@ buttonAdmin.addEventListener("submit", function (e) {
 
   setInterval(() => {
     ambilNomor();
-  }, 3000);
+  }, 1000);
 });
