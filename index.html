@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="beranda.css" />
+  </head>
+  <body>
+    <section id="beranda">
+      <section id="info">
+        <div class="kasir">
+          <div class="tombol">
+            <button class="tambah" style="display: none">Tambah</button>
+            <button class="kurang" style="display: none">Kurang</button>
+          </div>
+          <h1 class="angkaKasir"></h1>
+        </div>
+        <div class="penaksir">
+          <div class="tombol">
+            <button class="tambah" style="display: none">Tambah</button>
+            <button class="kurang" style="display: none">Kurang</button>
+          </div>
+          <h1 class="angkaPenaksir"></h1>
+        </div>
+      </section>
+      <button class="reset" style="display: none">Reset</button>
+      <form id="pw">
+        <input type="number" id="password" name="password" />
+        <button type="submit" style="width: 40px">N</button>
+      </form>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="gadai.js"></script>
+  </body>
+</html>
