@@ -1,0 +1,277 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body {
+  min-height: 100vh;
+  background: #f1f3f6;
+  font-family: "Inter", sans-serif;
+  color: #1e293b;
+}
+
+#beranda {
+  padding: 3rem 5rem;
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+#beranda #pw {
+  align-self: center;
+}
+
+#beranda #info {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* KARTU */
+
+#beranda #info .kasir,
+#beranda #info .penaksir,
+#beranda #info .galeri {
+  width: 20rem;
+  height: 20rem;
+  padding: 1.5rem;
+
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+/* JUDUL */
+
+#beranda #info .kasir::before,
+#beranda #info .penaksir::before,
+#beranda #info .galeri::before {
+  position: absolute;
+
+  top: 1.5rem;
+  left: 50%;
+  transform: translate(-50%, 0);
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #64748b;
+}
+
+#beranda #info .kasir::before {
+  content: "NOMOR KASIR";
+}
+
+#beranda #info .penaksir::before {
+  content: "NOMOR PENAKSIR";
+}
+
+#beranda #info .galeri::before {
+  content: "NOMOR GALERI";
+}
+
+/* ANGKA */
+
+#beranda #info h1 {
+  font-size: 6rem;
+  font-weight: 800;
+  color: #1e293b;
+  font-variant-numeric: tabular-nums;
+}
+
+/* KELOMPOK TOMBOL */
+
+#beranda #info .tombol {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  right: 1.5rem;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* TOMBOL */
+
+#beranda #info button {
+  flex: 1;
+  padding: 0.85rem;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+#beranda #info button:hover {
+  filter: brightness(0.92);
+  transform: translateY(-2px);
+}
+
+#beranda #info .tambah {
+  background: #16a34a;
+  color: white;
+}
+
+#beranda #info .kurang {
+  background: #dc2626;
+  color: white;
+}
+
+/* RESET */
+
+#beranda .reset {
+  width: fit-content;
+  align-self: center;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+
+  background: #334155;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#beranda .reset:hover {
+  filter: brightness(0.92);
+  transform: translateY(-2px);
+}
+
+/* konfirmasi reset */
+
+#modalKonfirmasi {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+}
+
+.kontenModal {
+  width: 320px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.ikonPeringatan {
+  font-size: 35px;
+  color: #d97706;
+  margin-bottom: 15px;
+}
+
+.kontenModal h2 {
+  margin: 0 0 10px;
+}
+
+.kontenModal p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.tombolModal {
+  display: flex;
+  gap: 10px;
+}
+
+.tombolModal button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#yesReset {
+  background: #16a34a;
+}
+
+#noReset {
+  background: #dc2626;
+}
+
+@media (max-width: 932px) {
+  #beranda #info {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+  }
+
+  #beranda {
+    padding: 3rem 1rem;
+  }
+}
+
+@media (max-width: 506px) {
+  #beranda {
+    padding: 3rem 0.5rem;
+  }
+
+  #beranda #info {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  #beranda #info h1 {
+    font-size: 4.5rem;
+  }
+
+  #beranda #info .kasir,
+  #beranda #info .penaksir,
+  #beranda #info .galeri {
+    width: 16rem;
+    padding: 1rem;
+  }
+
+  /* JUDUL */
+
+  #beranda #info .kasir::before,
+  #beranda #info .penaksir::before,
+  #beranda #info .galeri::before {
+    font-size: 0.9rem;
+  }
+
+  /* ANGKA */
+
+  #beranda #info h1 {
+    font-size: 5rem;
+  }
+
+  /* KELOMPOK TOMBOL */
+
+  #beranda #info .tombol {
+    gap: 0.7rem;
+    flex-direction: column;
+  }
+
+  /* TOMBOL */
+
+  #beranda #info button {
+    padding: 0.75rem 0.65rem;
+    font-size: 0.7rem;
+  }
+}
